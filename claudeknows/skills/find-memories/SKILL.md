@@ -1,5 +1,5 @@
 ---
-name: find-learnings
+name: find-memories
 description: Search stored conversation memories by keyword or project tag. Supports project:tag filtering and keyword search. Use when the user wants to find past learnings, decisions, or context.
 allowed-tools: Bash(uv *)
 argument-hint: [keyword or project:tag]
@@ -17,11 +17,11 @@ Search stored memory entries.
 2. Run:
 
 ```bash
-uv run skills/find-learnings/scripts/find_memory.py --keyword KEYWORD
+uv run skills/find-memories/scripts/find_memory.py --keyword KEYWORD
 # or
-uv run skills/find-learnings/scripts/find_memory.py --tag TAGNAME
+uv run skills/find-memories/scripts/find_memory.py --tag TAGNAME
 # or (no args = list all)
-uv run skills/find-learnings/scripts/find_memory.py
+uv run skills/find-memories/scripts/find_memory.py
 ```
 
 3. The script outputs JSON. Display results grouped by tag, showing:

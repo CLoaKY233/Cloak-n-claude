@@ -29,7 +29,7 @@ uv run skills/obtain/scripts/load_memory.py --tag TAGNAME
    - Tags represented
    - A 2–3 sentence synthesis of the most important points
 5. If the script prints a CONTEXT_WARNING (>10 entries), relay it and ask the user to narrow the search.
-6. If no entries match, say so and suggest `/find-learnings` to browse available memories.
+6. If no entries match, say so and suggest `/find-memories` to browse available memories.
 
 ## Active Context Rules
 

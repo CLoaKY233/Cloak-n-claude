@@ -5,7 +5,7 @@ Claude Code plugin for persistent conversation memory.
 ## Included Skills
 
 - `learn`
-- `find-learnings`
+- `find-memories`
 - `obtain`
 - `delete-memory`
 
@@ -25,7 +25,7 @@ Then invoke:
 
 ```text
 /claudeknows:learn
-/claudeknows:find-learnings
+/claudeknows:find-memories
 /claudeknows:obtain
 /claudeknows:delete-memory
 ```
