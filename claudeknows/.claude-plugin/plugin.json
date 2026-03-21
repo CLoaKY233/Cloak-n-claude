@@ -1,0 +1,8 @@
+{
+  "name": "claudeknows",
+  "description": "Memory plugin for Claude Code with /learn, /find-learnings, /obtain",
+  "version": "1.0.0",
+  "author": {
+    "name": "Lay Sheth"
+  }
+}
