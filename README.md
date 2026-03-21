@@ -1,4 +1,4 @@
-# cloak-n-claude
+# claudeknows
 
 Claude Code plugin for persistent conversation memory.
 
@@ -18,14 +18,14 @@ Set `CLAUDE_MEMORY_DIR` to override the storage location during local testing or
 ## Local Test
 
 ```bash
-claude --plugin-dir ./cloak-n-claude
+claude --plugin-dir ./claudeknows
 ```
 
 Then invoke:
 
 ```text
-/cloak-n-claude:learn
-/cloak-n-claude:find-learnings
-/cloak-n-claude:obtain
-/cloak-n-claude:delete-memory
+/claudeknows:learn
+/claudeknows:find-learnings
+/claudeknows:obtain
+/claudeknows:delete-memory
 ```

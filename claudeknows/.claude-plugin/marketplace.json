@@ -1,0 +1,17 @@
+{
+  "name": "claudeknows",
+  "owner": {
+    "name": "Lay Sheth",
+    "github": "cloaky233"
+  },
+  "description": "Persistent conversation memory for Claude Code via /learn, /find-learnings, /obtain",
+  "version": "0.1.0",
+  "homepage": "https://github.com/cloaky233/claudeknows",
+  "plugins": [
+    {
+      "name": "claudeknows",
+      "description": "Memory plugin for Claude Code with /learn, /find-learnings, /obtain",
+      "source": "./claudeknows/claudeknows"
+    }
+  ]
+}
