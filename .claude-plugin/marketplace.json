@@ -11,7 +11,7 @@
     {
       "name": "claudeknows",
       "description": "Memory plugin for Claude Code with /learn, /find-learnings, /obtain",
-      "source": "./claudeknows/claudeknows"
+      "source": "./claudeknows"
     }
   ]
 }
